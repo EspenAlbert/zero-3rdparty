@@ -53,7 +53,7 @@ class CommentConfig:
 <a id="compare_sections_def"></a>
 
 ### function: `compare_sections`
-- [source](../../zero_3rdparty/_internal/sections.py#L262)
+- [source](../../zero_3rdparty/_internal/sections.py#L263)
 > **Since:** 0.101.0
 
 ```python
@@ -79,7 +79,7 @@ Return section IDs with changes (modified or removed), excluding skipped section
 <a id="extract_sections_def"></a>
 
 ### function: `extract_sections`
-- [source](../../zero_3rdparty/_internal/sections.py#L253)
+- [source](../../zero_3rdparty/_internal/sections.py#L254)
 > **Since:** 0.101.0
 
 ```python
@@ -96,7 +96,7 @@ def extract_sections(content: str, tool_name: str, config: CommentConfig, filena
 <a id="extract_sections_from_path_def"></a>
 
 ### function: `extract_sections_from_path`
-- [source](../../zero_3rdparty/_internal/sections.py#L443)
+- [source](../../zero_3rdparty/_internal/sections.py#L444)
 > **Since:** 0.101.0
 
 ```python
@@ -113,7 +113,7 @@ def extract_sections_from_path(path: Path, tool_name: str) -> dict[str, str]: ..
 <a id="has_sections_def"></a>
 
 ### function: `has_sections`
-- [source](../../zero_3rdparty/_internal/sections.py#L249)
+- [source](../../zero_3rdparty/_internal/sections.py#L250)
 > **Since:** 0.101.0
 
 ```python
@@ -130,7 +130,7 @@ def has_sections(content: str, tool_name: str, config: CommentConfig) -> bool: .
 <a id="has_sections_in_path_def"></a>
 
 ### function: `has_sections_in_path`
-- [source](../../zero_3rdparty/_internal/sections.py#L438)
+- [source](../../zero_3rdparty/_internal/sections.py#L439)
 > **Since:** 0.101.0
 
 ```python
@@ -147,7 +147,7 @@ def has_sections_in_path(path: Path, tool_name: str) -> bool: ...
 <a id="parse_sections_from_path_def"></a>
 
 ### function: `parse_sections_from_path`
-- [source](../../zero_3rdparty/_internal/sections.py#L433)
+- [source](../../zero_3rdparty/_internal/sections.py#L434)
 > **Since:** 0.101.0
 
 ```python
@@ -183,7 +183,7 @@ Convert text to lowercase slug suitable for section marker IDs.
 <a id="wrap_in_default_section_def"></a>
 
 ### function: `wrap_in_default_section`
-- [source](../../zero_3rdparty/_internal/sections.py#L310)
+- [source](../../zero_3rdparty/_internal/sections.py#L311)
 > **Since:** 0.101.0
 
 ```python
@@ -200,7 +200,7 @@ def wrap_in_default_section(content: str, tool_name: str, config: CommentConfig)
 <a id="wrap_section_def"></a>
 
 ### function: `wrap_section`
-- [source](../../zero_3rdparty/_internal/sections.py#L304)
+- [source](../../zero_3rdparty/_internal/sections.py#L305)
 > **Since:** 0.101.0
 
 ```python
@@ -241,7 +241,7 @@ class SectionChanges:
 <a id="changed_sections_def"></a>
 
 ### function: `changed_sections`
-- [source](../../zero_3rdparty/_internal/sections.py#L281)
+- [source](../../zero_3rdparty/_internal/sections.py#L282)
 > **Since:** 0.102.0
 
 ```python
@@ -267,7 +267,7 @@ Return modified and missing sections separately.
 <a id="get_comment_config_def"></a>
 
 ### function: `get_comment_config`
-- [source](../../zero_3rdparty/_internal/sections.py#L126)
+- [source](../../zero_3rdparty/_internal/sections.py#L127)
 - [Example: Resolve CommentConfig from a file path or override](../examples/sections/get_comment_config.md)
 > **Since:** 0.101.0
 
@@ -285,7 +285,7 @@ def get_comment_config(path: Path | str, override: CommentConfig | None = None) 
 <a id="parse_sections_def"></a>
 
 ### function: `parse_sections`
-- [source](../../zero_3rdparty/_internal/sections.py#L161)
+- [source](../../zero_3rdparty/_internal/sections.py#L162)
 - [Example: Parse content with DO_NOT_EDIT/OK_EDIT markers into Section objects](../examples/sections/parse_sections.md)
 > **Since:** 0.101.0
 

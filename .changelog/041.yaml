@@ -1,0 +1,12 @@
+name: sections
+ts: 2026-12-03 08:13:10.519428+00:00
+type: fix
+author: Hunter Hogan
+changelog_message: 'fix(sections): Recognize .git/info/exclude'
+group: sections
+message: 'fix(sections): Recognize .git/info/exclude
+
+
+  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
+rephrased: true
+short_sha: c88335
