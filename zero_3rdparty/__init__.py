@@ -4,7 +4,7 @@ from zero_3rdparty import sections
 from zero_3rdparty.hash_utils import short_hash
 from zero_3rdparty.timeparse import parse_duration
 
-VERSION = "0.104.7"
+VERSION = "0.105.0"
 __all__ = [
     "sections",
     "short_hash",

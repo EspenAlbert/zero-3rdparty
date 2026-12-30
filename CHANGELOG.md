@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.105.0 2026-12-30T08-31Z
+
+### __Root__
+- New function `parse_duration`
+- New function `short_hash`
+
+
 ## 0.104.7 2026-10-03T11-36Z
 
 ### Sections

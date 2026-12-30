@@ -21,3 +21,8 @@ type: make_public
 details: created in hash_utils.py
 full_path: hash_utils.short_hash
 group: __ROOT__
+---
+name: 0.105.0
+ts: 2026-12-30 08:31:31.887814+00:00
+type: release
+old_version: 0.104.7

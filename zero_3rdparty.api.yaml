@@ -1,6 +1,63 @@
 pkg_import_name: zero_3rdparty
-version: 0.104.7
+version: 0.105.0
 groups:
+- name: __ROOT__
+  symbols:
+  - name: short_hash
+    module_path: hash_utils
+    docstring: '
+
+      A stable, short id: the sha256 hexdigest prefix of `text`.
+
+
+      >>> short_hash("hello")
+
+      ''2cf24dba5fb0''
+
+      >>> short_hash("hello", length=8)
+
+      ''2cf24dba''
+
+      >>> short_hash("hello") == short_hash("hello")
+
+      True
+
+      >>> short_hash("") != short_hash("x")
+
+      True
+
+      '
+    line_number: 8
+    type: function
+    signature:
+      parameters:
+      - name: text
+        kind: positional_or_keyword
+        type_annotation: str
+        type_imports: []
+      - name: length
+        kind: positional_or_keyword
+        type_annotation: int
+        type_imports: []
+        default:
+          value_repr: '12'
+          is_factory: false
+      return_annotation: str
+      return_type_imports: []
+  - name: parse_duration
+    module_path: timeparse
+    docstring: "\nParse a shorthand duration — weeks (`w`), days (`d`), or hours (`h`) — into a `timedelta`.\n\n>>> parse_duration(\"26w\")\ndatetime.timedelta(days=182)\n>>> parse_duration(\"30d\")\ndatetime.timedelta(days=30)\n>>> parse_duration(\"24h\")\ndatetime.timedelta(days=1)\n>>> parse_duration(\" 1w \")\ndatetime.timedelta(days=7)\n>>> parse_duration(\"every week\")\nTraceback (most recent call last):\n    ...\nValueError: invalid duration 'every week'; use a duration like 4w, 7d, or 24h\n"
+    line_number: 161
+    type: function
+    signature:
+      parameters:
+      - name: value
+        kind: positional_or_keyword
+        type_annotation: str
+        type_imports: []
+      return_annotation: timedelta
+      return_type_imports:
+      - datetime.timedelta
 - name: sections
   symbols:
   - name: CommentConfig
@@ -453,4 +510,4 @@ groups:
         - zero_3rdparty._internal.sections.CommentConfig
       return_annotation: str
       return_type_imports: []
-dumped_at: 2026-10-03 11:36:55.144339+00:00
+dumped_at: 2026-12-30 08:31:31.866600+00:00

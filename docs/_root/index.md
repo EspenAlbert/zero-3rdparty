@@ -17,7 +17,7 @@
 
 ### function: `parse_duration`
 - [source](../../zero_3rdparty/timeparse.py#L161)
-> **Since:** unreleased
+> **Since:** 0.105.0
 
 ```python
 def parse_duration(value: str) -> timedelta: ...
@@ -42,14 +42,14 @@ ValueError: invalid duration 'every week'; use a duration like 4w, 7d, or 24h
 
 | Version | Change |
 |---------|--------|
-| unreleased | Made public |
+| 0.105.0 | Made public |
 <!-- === OK_EDIT: pkg-ext parse_duration_def === -->
 <!-- === DO_NOT_EDIT: pkg-ext short_hash_def === -->
 <a id="short_hash_def"></a>
 
 ### function: `short_hash`
 - [source](../../zero_3rdparty/hash_utils.py#L8)
-> **Since:** unreleased
+> **Since:** 0.105.0
 
 ```python
 def short_hash(text: str, length: int = 12) -> str: ...
@@ -70,5 +70,5 @@ True
 
 | Version | Change |
 |---------|--------|
-| unreleased | Made public |
+| 0.105.0 | Made public |
 <!-- === OK_EDIT: pkg-ext short_hash_def === -->
