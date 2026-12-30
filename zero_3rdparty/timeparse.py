@@ -8,6 +8,7 @@ kinds of time expressions.
 """
 
 import re
+from datetime import timedelta
 
 SIGN = r"(?P<sign>[+|-])?"
 # YEARS      = r'(?P<years>\d+)\s*(?:ys?|yrs?.?|years?)'
@@ -151,3 +152,31 @@ def timeparse(sval, granularity="seconds"):
             else:
                 # SECS is a float, we will return a float
                 return sign * sum([MULTIPLIERS[k] * float(v) for (k, v) in list(mdict.items()) if v is not None])
+
+
+_DURATION_RE = re.compile(r"^(?P<count>\d+)(?P<unit>[wdh])$")
+_DURATION_UNIT_SECONDS = {"h": 3600, "d": 86400, "w": 604800}
+
+
+def parse_duration(value: str) -> timedelta:
+    """
+    Parse a shorthand duration — weeks (`w`), days (`d`), or hours (`h`) — into a `timedelta`.
+
+    >>> parse_duration("26w")
+    datetime.timedelta(days=182)
+    >>> parse_duration("30d")
+    datetime.timedelta(days=30)
+    >>> parse_duration("24h")
+    datetime.timedelta(days=1)
+    >>> parse_duration(" 1w ")
+    datetime.timedelta(days=7)
+    >>> parse_duration("every week")
+    Traceback (most recent call last):
+        ...
+    ValueError: invalid duration 'every week'; use a duration like 4w, 7d, or 24h
+    """
+    match = _DURATION_RE.match(value.strip())
+    if not match:
+        raise ValueError(f"invalid duration {value!r}; use a duration like 4w, 7d, or 24h")
+    count = int(match.group("count"))
+    return timedelta(seconds=count * _DURATION_UNIT_SECONDS[match.group("unit")])
