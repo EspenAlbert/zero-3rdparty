@@ -11,6 +11,7 @@ theme:
 # === DO_NOT_EDIT: pkg-ext nav ===
 nav:
   - Home: index.md
+  - zero_3rdparty: _root/index.md
   - sections:
     - Overview: sections/index.md
     - Section: sections/section.md
